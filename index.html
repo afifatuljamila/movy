@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Buah Afifah 🍎</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- BAR ATAS (KONTAK & SOSMED) -->
+  <div class="top-bar bg-light text-success py-2 shadow-sm text-center">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+      <div class="contact-info small">
+        📞 0812-3456-7890 | 📍 Jl. pangtonggal No. 45, pamekasan
+      </div>
+      <div class="social-icons">
+        <a href="#" class="text-success me-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-success me-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-success"><i class="bi bi-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+        <img src="https://cdn-icons-png.flaticon.com/512/415/415733.png" alt="Logo" width="40" class="me-2 rounded-circle shadow">
+        Toko Buah Afifah 🍎
+      </a>
+      <button class="btn btn-warning position-relative" onclick="showCart()">
+        <i class="bi bi-cart4"></i> Keranjang
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="text-center py-5 hero-section">
+    <h1 class="fw-bold text-white typing-text">Selamat Datang di Toko Buah Afifah 🍇</h1>
+    <p class="text-light fade-in">Segar, sehat, dan langsung dari kebun pilihan!</p>
+  </section>
+
+  <!-- PRODUK -->
+  <div class="container my-5">
+    <div class="row" id="product-list"></div>
+  </div>
+
+  <!-- MODAL KERANJANG -->
+  <div class="modal fade" id="cartModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-warning">
+          <h5 class="modal-title">🛒 Keranjang Belanja Anda</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <table class="table table-bordered text-center align-middle">
+            <thead class="table-success">
+              <tr>
+                <th>Nama Buah</th>
+                <th>Jumlah</th>
+                <th>Harga Satuan</th>
+                <th>Subtotal</th>
+              </tr>
+            </thead>
+            <tbody id="cart-items"></tbody>
+          </table>
+          <h5 class="text-end fw-bold">Total: <span id="total">Rp 0</span></h5>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-success" onclick="checkout()">Checkout</button>
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4 bg-success text-white mt-5">
+    <div class="container">
+      <p class="mb-1">&copy; 2025 <strong>Toko Buah Afifah 🍉</strong></p>
+      <p class="mb-1">📍 Alamat: Jl. pangtonggal No. 45, pamekasan, Jawa Timur</p>
+      <p class="mb-3">📞 Telp: 0812-3456-7890</p>
+      <small>Dibuat dengan ❤️ oleh <strong>Afifatul Jamila</strong></small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

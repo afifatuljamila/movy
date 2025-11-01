@@ -1,0 +1,76 @@
+body {
+  background-color: #f8fdf5;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BAR ATAS */
+.top-bar {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+.top-bar a {
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.top-bar a:hover {
+  color: #ffc107;
+}
+
+/* HERO SECTION */
+.hero-section {
+  background: linear-gradient(120deg, #28a745, #8fd19e);
+  color: white;
+  padding: 80px 20px;
+  box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 0 0 30px 30px;
+}
+
+/* ANIMASI */
+.typing-text {
+  animation: typing 3s steps(30, end), blink 0.7s infinite;
+  border-right: 3px solid white;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+}
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.fade-in {
+  animation: fadeIn 2s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* PRODUK CARD */
+.card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.card img {
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 3px solid #ffc107;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(120deg, #28a745, #5cd47d);
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+}
